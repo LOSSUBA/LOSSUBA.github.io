@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-16 -16 152 152">
+  <style>
+    .bg { fill: #ffffff; }
+    .fg { fill: #000000; }
+    .fg-stroke { stroke: #000000; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #000000; }
+      .fg { fill: #ffffff; }
+      .fg-stroke { stroke: #ffffff; }
+    }
+  </style>
+  <rect class="bg" x="-16" y="-16" width="152" height="152" rx="24"/>
+  <rect class="fg-stroke" x="4.5" y="4.5" width="111" height="111" fill="none" stroke-width="9"/>
+  <rect class="fg" x="18" y="18" width="25" height="84"/>
+  <circle class="fg-stroke" cx="77" cy="77" r="18.5" fill="none" stroke-width="13"/>
+</svg>

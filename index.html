@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lossuba Labs</title>
+  <meta name="description" content="Lossuba Labs is a solo studio making pro-people apps and games.">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+  <link rel="canonical" href="https://lossuba.github.io/">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="logo-512.png" sizes="512x512" type="image/png">
+  <link rel="apple-touch-icon" href="logo-512.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="sitemap" type="application/xml" title="Sitemap" href="https://lossuba.github.io/sitemap.xml">
+
+  <link rel="preload" as="font" type="font/woff2" href="fonts/satoshi-400.woff2" crossorigin>
+  <link rel="preload" as="font" type="font/woff2" href="fonts/satoshi-500.woff2" crossorigin>
+  <link rel="preload" as="font" type="font/woff2" href="fonts/satoshi-700.woff2" crossorigin>
+
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://lossuba.github.io/">
+  <meta property="og:site_name" content="Lossuba Labs">
+  <meta property="og:title" content="Lossuba Labs">
+  <meta property="og:description" content="Solo studio making pro-people apps and games.">
+  <meta property="og:image" content="https://lossuba.github.io/logo-512.png">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Lossuba Labs">
+  <meta name="twitter:description" content="Solo studio making pro-people apps and games.">
+  <meta name="twitter:image" content="https://lossuba.github.io/logo-512.png">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Lossuba Labs",
+    "alternateName": "LOSSUBA",
+    "url": "https://lossuba.github.io/",
+    "logo": "https://lossuba.github.io/logo-512.png",
+    "description": "Solo studio making pro-people apps and games.",
+    "sameAs": ["https://github.com/LOSSUBA/"]
+  }
+  </script>
+
+  <script>
+    const saved = localStorage.getItem('lossuba-theme');
+    document.documentElement.dataset.theme = saved || (matchMedia('(prefers-color-scheme:dark)').matches ? 'dark' : 'light');
+  </script>
+
+  <style>
+    @font-face { font-family: 'Satoshi'; src: url('fonts/satoshi-400.woff2') format('woff2'); font-weight: 400; font-display: swap; }
+    @font-face { font-family: 'Satoshi'; src: url('fonts/satoshi-500.woff2') format('woff2'); font-weight: 500; font-display: swap; }
+    @font-face { font-family: 'Satoshi'; src: url('fonts/satoshi-700.woff2') format('woff2'); font-weight: 700; font-display: swap; }
+
+    :root { --bg: #fff; --fg: #000; --muted: #525252; --line: #d4d4d4; }
+    [data-theme="dark"] { --bg: #000; --fg: #fff; --muted: #a3a3a3; --line: #2e2e2e; }
+
+    * { box-sizing: border-box; margin: 0; }
+    ::selection { background: var(--fg); color: var(--bg); }
+
+    body {
+      height: 100dvh;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      background: var(--bg);
+      color: var(--fg);
+      font-family: 'Satoshi', system-ui, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    main {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      max-width: min(90vw, 480px);
+    }
+
+    .mark {
+      width: clamp(76px, 12vmin, 112px);
+      height: clamp(76px, 12vmin, 112px);
+      margin-bottom: clamp(20px, 3.2vmin, 34px);
+    }
+
+    h1 {
+      font-size: clamp(24px, 4.5vmin, 42px);
+      font-weight: 700;
+      letter-spacing: -0.03em;
+      line-height: 1.1;
+      margin-bottom: clamp(8px, 1.4vmin, 14px);
+    }
+
+    p {
+      font-size: clamp(14px, 2vmin, 18px);
+      font-weight: 400;
+      color: var(--muted);
+      line-height: 1.5;
+      margin-bottom: clamp(20px, 3.2vmin, 32px);
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: clamp(9px, 1.3vmin, 12px) clamp(16px, 2.4vmin, 22px);
+      border: 2.5px solid var(--fg);
+      color: var(--fg);
+      text-decoration: none;
+      font-size: clamp(13px, 1.6vmin, 15px);
+      font-weight: 700;
+      letter-spacing: -0.01em;
+    }
+
+    .btn:hover { background: var(--fg); color: var(--bg); }
+
+    .theme {
+      position: fixed;
+      top: 20px;
+      right: 20px;
+      width: 34px;
+      height: 34px;
+      display: grid;
+      place-items: center;
+      background: transparent;
+      color: var(--fg);
+      border: 1px solid var(--line);
+      cursor: pointer;
+    }
+
+    .theme:hover { border-color: var(--fg); background: var(--fg); color: var(--bg); }
+    .btn:focus-visible, .theme:focus-visible { outline: 2px solid var(--fg); outline-offset: 4px; }
+  </style>
+</head>
+<body>
+  <button class="theme" id="theme" type="button" aria-label="Switch theme">
+    <svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true">
+      <circle cx="8" cy="8" r="6.5" fill="none" stroke="currentColor" stroke-width="1.5"/>
+      <path d="M8 1.5A6.5 6.5 0 0 0 8 14.5Z" fill="currentColor"/>
+    </svg>
+  </button>
+
+  <main>
+    <svg class="mark" viewBox="0 0 120 120" role="img" aria-label="Lossuba Labs logo">
+      <rect x="4.5" y="4.5" width="111" height="111" fill="none" stroke="currentColor" stroke-width="9"/>
+      <rect x="18" y="18" width="25" height="84" fill="currentColor"/>
+      <circle cx="77" cy="77" r="18.5" fill="none" stroke="currentColor" stroke-width="13"/>
+    </svg>
+    <h1>Lossuba Labs</h1>
+    <p>Solo studio making pro-people apps and games.</p>
+    <a class="btn" href="https://github.com/LOSSUBA/" rel="noopener">github.com/LOSSUBA &#8599;</a>
+  </main>
+
+  <script>
+    document.getElementById('theme').onclick = () => {
+      const next = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+      document.documentElement.dataset.theme = next;
+      localStorage.setItem('lossuba-theme', next);
+    };
+  </script>
+</body>
+</html>

@@ -1,0 +1,6 @@
+# Lossuba Labs
+
+> Solo studio making pro-people apps and games.
+
+- Website: https://lossuba.github.io/
+- GitHub: https://github.com/LOSSUBA/
